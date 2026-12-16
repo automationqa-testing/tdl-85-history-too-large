@@ -1,0 +1,8 @@
+{
+  "name": "tdl-85-history-too-large",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "src/index.js",
+  "engines": { "node": ">=20" }
+}
